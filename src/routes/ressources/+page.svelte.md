@@ -173,7 +173,7 @@
       links: [
         {
           title: "Manifesto Draft",
-          href: "https://toplap.org/wiki/ManifestoDraft",
+          href: "https://toplap.org/wiki/ManifestoDraft.html",
           description: "Manifeste du collectif TOPLAP",
         },
         {
@@ -244,7 +244,7 @@
         },
         {
           title: "ICLC Shangaï (2024)",
-          href: "https://iclc.toplap.org/2023/",
+          href: "https://iclc.toplap.org/2024/",
           description: "Conférence à Shangaï",
         },
         {
@@ -259,7 +259,7 @@
         },
         {
           title: "ICLC Limerick (2020)",
-          href: "https://iclc.toplap.org/2021/",
+          href: "https://iclc.toplap.org/2020/",
           description: "Conférence à Limerick",
         },
       ],
@@ -557,7 +557,7 @@
         },
         {
           title: "Cardinal",
-          href: "https://github.com/karlstav/cava",
+          href: "https://github.com/DISTRHO/Cardinal",
           description: "Version libre et open-source de VCVRack. Fork du projet principal."
         },
         {
@@ -710,7 +710,7 @@
           description: "Principal ouvrage (seconde édition actualisée en 2025)"
         },
         {
-          title: "Awesome Live Coding",
+          title: "Awesome SuperCollider",
           href: "https://github.com/madskjeldgaard/awesome-supercollider",
           description: "Archive d'une liste de ressources collaboratives (2022).",
         }

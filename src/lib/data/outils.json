@@ -110,5 +110,54 @@
     "description": "FaustX est un sur-ensemble de Faust pour le live coding. On y nomme un exemplaire et on agit dessus pendant que le son joue : remplacer le corps d'un module en gardant sa mémoire, le recâbler, piloter un réglage par un signal. FaustX traduit vers du Faust ordinaire. Il est livré avec un catalogue des 998 fonctions publiques de la bibliothèque Faust, avec leurs paramètres, valeurs de départ et bornes.",
     "image": "/images/tools/faustx.svg",
     "link": "https://github.com/roomi-fields/faustx"
+  },
+  {
+    "name": "OCC",
+    "creator": "Guillaume Piccarreta",
+    "description": "OCC est un environnement de live coding dans le navigateur. Il relie des visuels génératifs à une synthèse audio à l'échelle de l'échantillon.",
+    "image": "/images/tools/occ.webp",
+    "link": "https://gcode.tools/occ/"
+  },
+  {
+    "name": "webFoxDot / crashDot",
+    "creator": "Crash Server",
+    "description": "crashDot permet de live coder avec une syntaxe proche de FoxDot directement dans le navigateur. Le moteur audio de SuperCollider (scsynth) est compilé en WebAssembly : aucune installation n'est nécessaire.",
+    "image": "/images/tools/crashdot.webp",
+    "link": "https://crash01.duckdns.org/webFoxDot/"
+  },
+  {
+    "name": "Gwion",
+    "creator": "Jérémie Astor",
+    "description": "Gwion est un langage de programmation dédié à la musique, fortement inspiré de ChucK. Il y ajoute des fonctionnalités de haut niveau : templates, fonctions de première classe, etc.",
+    "image": "/images/tools/gwion.webp",
+    "link": "https://github.com/Gwion/Gwion"
+  },
+  {
+    "name": "Fragment",
+    "creator": "Julien Verneuil",
+    "description": "Fragment est un environnement web de live coding audiovisuel et collaboratif. Le son est synthétisé à partir des pixels produits par du code GLSL écrit en direct.",
+    "image": "/images/tools/fragment.webp",
+    "link": "https://www.fsynth.com"
+  },
+  {
+    "name": "ChipGrid",
+    "creator": "SVDK",
+    "description": "ChipGrid est un environnement de live coding 8-bit contenu dans une seule page web. Des lettres placées sur une grille forment un programme qui pilote une puce sonore à 4 voix et dessine sur un petit écran. Tutoriel en français et en anglais.",
+    "image": "/images/tools/chipgrid.webp",
+    "link": "https://svdk.fr/work/chipgrid/"
+  },
+  {
+    "name": "Idyl",
+    "creator": "Johann Philippe",
+    "description": "Idyl est un langage de programmation fonctionnel pour la description du temps. Il est conçu pour la planification, la composition et les comportements réactifs.",
+    "image": "/images/tools/idyl.svg",
+    "link": "https://github.com/johannphilippe/idyl"
+  },
+  {
+    "name": "ossia score",
+    "creator": "Jean-Michaël Celerier et co.",
+    "description": "ossia score est un séquenceur intermédia libre et open source pour créer des spectacles interactifs. Il pilote OSC, MIDI, DMX, son et vidéo, et permet le live coding en JavaScript, shaders ou Faust.",
+    "image": "/images/tools/ossia.webp",
+    "link": "https://ossia.io"
   }
 ]
