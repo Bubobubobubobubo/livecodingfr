@@ -1,8 +1,8 @@
 <script lang="ts">
-  export let info: string;
+  let { info }: { info: string } = $props();
 </script>
 
-<div class="alert bg-theme-bg-secondary border-theme-border-primary border mb-6">
+<div class="alert grid-flow-row grid-cols-1 justify-items-center text-center sm:grid-flow-col sm:grid-cols-[auto_1fr] sm:justify-items-start sm:text-start p-4 text-base bg-none bg-theme-bg-secondary border-theme-border-primary border mb-6">
   <svg
     xmlns="http://www.w3.org/2000/svg"
     fill="none"

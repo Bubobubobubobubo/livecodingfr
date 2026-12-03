@@ -1,10 +1,8 @@
 <script lang="ts">
-  export let date: string;
-  export let title: string;
-  export let description: string;
-  export let link: string = "";
+  type Props = { date: string; title: string; description: string; link?: string };
+  let { date, title, description, link = "" }: Props = $props();
 
-  let realDate = date.split(" ");
+  const realDate = $derived(date.split(" "));
 </script>
 
 <div class="flex flex-row">

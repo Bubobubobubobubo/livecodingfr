@@ -1,12 +1,40 @@
-@tailwind base;
+@import "tailwindcss" source(none);
+@source "./";
+@plugin "daisyui" {
+  themes: false;
+}
+
+@theme inline {
+  --color-theme-bg-primary: rgb(var(--color-bg-primary));
+  --color-theme-bg-secondary: rgb(var(--color-bg-secondary));
+  --color-theme-bg-tertiary: rgb(var(--color-bg-tertiary));
+  --color-theme-text-primary: rgb(var(--color-text-primary));
+  --color-theme-text-secondary: rgb(var(--color-text-secondary));
+  --color-theme-text-muted: rgb(var(--color-text-muted));
+  --color-theme-accent-primary: rgb(var(--color-accent-primary));
+  --color-theme-accent-secondary: rgb(var(--color-accent-secondary));
+  --color-theme-accent-tertiary: rgb(var(--color-accent-tertiary));
+  --color-theme-border-primary: rgb(var(--color-border-primary));
+  --color-theme-border-secondary: rgb(var(--color-border-secondary));
+}
+
+/* Defaults of Tailwind 3 that the pages expect */
+@layer base {
+  *, ::before, ::after {
+    border-color: var(--color-gray-200);
+  }
+
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+}
 
 /* Theme System Variables */
 :root {
   /* Existing DaisyUI variables */
-  --rounded-box: 0;
-  --rounded-btn: 0;
-  --rounded-badge: 0;
-  --tab-radius: 0;
+  --radius-box: 0;
+  --radius-field: 0;
+  --radius-selector: 0;
   
   /* Dark Theme (Default) */
   --color-bg-primary: 23 23 23;        /* neutral-900 */
@@ -64,6 +92,7 @@
   --color-border-secondary: 98 104 128; /* #626880 */
 }
 
+@layer base {
 /* Set IBM Plex Sans as default font */
 html,
 body,
@@ -76,15 +105,28 @@ body {
   font-size: 16px;
   font-weight: 400;
   line-height: 1.6;
+  color: rgb(var(--color-text-primary));
 }
-@layer utilities {
+}
 
-    .animate-gradient {
+@utility animate-gradient {
       background-size: 300%;
       -webkit-animation: animatedgradient 6s ease infinite alternate;
       -moz-animation: animatedgradient 6s ease infinite alternate;
       animation: animatedgradient 6s ease infinite alternate;
-    }
+}
+
+@utility no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@layer utilities {
+
 
     @keyframes animatedgradient {
       0% {
@@ -107,17 +149,6 @@ body {
       display: none;
     }
 
-
-    /* Hide scrollbar for Chrome, Safari and Opera */
-    .no-scrollbar::-webkit-scrollbar {
-        display: none;
-    }
-
-    /* Hide scrollbar for IE, Edge and Firefox */
-    .no-scrollbar {
-          -ms-overflow-style: none;  /* IE and Edge */
-          scrollbar-width: none;  /* Firefox */
-    }
 
 
     .footer-style {
@@ -188,7 +219,8 @@ body {
   }
 
   p {
-    @apply text-lg text-theme-text-primary mb-6 leading-relaxed font-normal;
+    @apply text-lg text-theme-text-primary mb-6 font-normal;
+    line-height: var(--leading-relaxed);
   }
 
   li {
@@ -227,5 +259,3 @@ body {
     @apply bg-theme-bg-secondary py-5 px-6 mx-0 my-8 border-l-4 border-theme-accent-primary text-base text-theme-text-primary leading-relaxed font-normal italic;
   }
 }
-@tailwind components;
-@tailwind utilities;

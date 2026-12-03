@@ -1,10 +1,13 @@
 <script>
-     import Grid from "$lib/components/Grid.svelte";
-     import Portrait from "$lib/components/Portrait.svelte";
-     import Membres from "$lib/data/membres.json";
-     import { shuffleArray } from "$lib/utils";
+     import Grid from "#lib/components/Grid.svelte";
+     import Portrait from "#lib/components/Portrait.svelte";
+     import Membres from "#lib/data/membres.json";
+     import { onMount } from "svelte";
+     import { shuffled } from "#lib/utils.ts";
      let members = Membres;
-     shuffleArray(members);
+     onMount(() => {
+          members = shuffled(Membres);
+     });
 </script>
 <svelte:head>
     <title>Membres</title> 
@@ -15,13 +18,12 @@
 # Membres
 
 <Grid columns={3} gap={1}>
-     {#each members as member}
+     {#each members as member (member)}
           <Portrait 
                name={member.name} 
                description={member.description} 
                image={member.image} 
                site={member.site} 
-               mail={member.mail}
           />
      {/each}
 </Grid>

@@ -1,9 +1,12 @@
 <script lang="ts">
-  export let title: string;
-  export let description: string;
-  export let link: string;
-  export let platform: 'discord' | 'telegram' | 'email' | 'web' = 'web';
-  export let members: string = '';
+  type Props = {
+    title: string;
+    description: string;
+    link: string;
+    platform?: 'discord' | 'telegram' | 'email' | 'web';
+    members?: string;
+  };
+  let { title, description, link, platform = 'web', members = '' }: Props = $props();
   
   const getIcon = () => {
     switch(platform) {
@@ -35,7 +38,7 @@
 >
   <div class="p-5">
     <div class="flex items-start justify-between mb-3">
-      <div class="flex-grow">
+      <div class="grow">
         <h3 class="text-xl font-bold text-theme-text-primary group-hover:text-theme-accent-primary transition-colors mb-1">
           {title}
         </h3>

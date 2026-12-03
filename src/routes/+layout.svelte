@@ -1,8 +1,11 @@
 <script lang="ts">
-  import "../app.postcss";
-  import ThemeSwitcher from '$lib/components/ThemeSwitcher.svelte';
+  import "../app.css";
+  import type { Snippet } from 'svelte';
+  import ThemeSwitcher from '#lib/components/ThemeSwitcher.svelte';
   
-  let showMenu = false;
+  let { children }: { children: Snippet } = $props();
+
+  let showMenu = $state(false);
   function toggleNavbar() {
     showMenu = !showMenu;
   }
@@ -13,7 +16,7 @@
       <div class="max-w-7xl mx-auto">
         <div class="flex justify-between items-center">
           <!-- Logo -->
-          <div class="flex-shrink-0">
+          <div class="shrink-0">
             <a
               href="/"
               class="text-xl sm:text-2xl font-bold text-theme-text-primary hover:text-theme-accent-primary transition-colors duration-300 tracking-tight"
@@ -39,9 +42,9 @@
           <!-- Mobile menu button -->
           <div class="md:hidden flex items-center">
             <button
-              on:click={toggleNavbar}
+              onclick={toggleNavbar}
               type="button"
-              class="inline-flex items-center justify-center p-2 text-theme-text-secondary hover:text-theme-accent-primary hover:bg-theme-bg-secondary focus:outline-none focus:ring-2 focus:ring-inset focus:ring-theme-accent-primary transition-all duration-200"
+              class="inline-flex items-center justify-center p-2 text-theme-text-secondary hover:text-theme-accent-primary hover:bg-theme-bg-secondary focus:outline-hidden focus:ring-2 focus:ring-inset focus:ring-theme-accent-primary transition-all duration-200"
               class:bg-theme-bg-secondary={showMenu}
               aria-expanded={showMenu}
               aria-label={showMenu ? 'Close menu' : 'Open menu'}
@@ -64,14 +67,14 @@
         <div class="md:hidden" class:block={showMenu} class:hidden={!showMenu} class:animate-in={showMenu} class:slide-in-from-top-2={showMenu} class:duration-200={showMenu}>
         <div class="mt-3 border-t border-theme-border-primary pt-3">
             <div class="space-y-1 pb-2">
-              <a href="/evenements" class="mobile-nav-link" on:click={() => showMenu = false}>Évènements</a>
-              <a href="/membres" class="mobile-nav-link" on:click={() => showMenu = false}>Membres</a>
-              <a href="/outils" class="mobile-nav-link" on:click={() => showMenu = false}>Outils</a>
-              <a href="/reseaux" class="mobile-nav-link" on:click={() => showMenu = false}>Réseaux</a>
-              <a href="/ressources" class="mobile-nav-link" on:click={() => showMenu = false}>Ressources</a>
-              <a href="/presse" class="mobile-nav-link" on:click={() => showMenu = false}>Presse</a>
-              <a href="/contacts" class="mobile-nav-link" on:click={() => showMenu = false}>Contact</a>
-              <a href="https://cookieforum.livecoding.fr" class="mobile-nav-link" on:click={() => showMenu = false}>Forum</a>
+              <a href="/evenements" class="mobile-nav-link" onclick={() => showMenu = false}>Évènements</a>
+              <a href="/membres" class="mobile-nav-link" onclick={() => showMenu = false}>Membres</a>
+              <a href="/outils" class="mobile-nav-link" onclick={() => showMenu = false}>Outils</a>
+              <a href="/reseaux" class="mobile-nav-link" onclick={() => showMenu = false}>Réseaux</a>
+              <a href="/ressources" class="mobile-nav-link" onclick={() => showMenu = false}>Ressources</a>
+              <a href="/presse" class="mobile-nav-link" onclick={() => showMenu = false}>Presse</a>
+              <a href="/contacts" class="mobile-nav-link" onclick={() => showMenu = false}>Contact</a>
+              <a href="https://cookieforum.livecoding.fr" class="mobile-nav-link" onclick={() => showMenu = false}>Forum</a>
             </div>
           </div>
         </div>
@@ -80,7 +83,7 @@
   </header>
 <main class="bg-theme-bg-primary flex-1">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-    <slot />
+    {@render children()}
   </div>
 </main>
 <footer class="bg-theme-bg-primary border-t border-theme-border-primary mt-auto">

@@ -1,8 +1,6 @@
 <script lang="ts">
-  export let title: string;
-  export let description: string;
-  export let image: string;
-  export let link: string;
+  type Props = { title: string; description: string; image: string; link: string };
+  let { title, description, image, link }: Props = $props();
 
   const truncateString = (title: string, length: number) => {
     return title.length > length ? title.slice(0, length - 3) + "..." : title;

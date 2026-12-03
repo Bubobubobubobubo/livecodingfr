@@ -1,7 +1,7 @@
 <script>
-     import Info from "$lib/components/Info.svelte";
-     import Gallery from "$lib/components/Gallery.svelte";
-     import YouTubeLazyLoad from "$lib/components/YouTubeLazyLoad.svelte";
+     import Info from "#lib/components/Info.svelte";
+     import Gallery from "#lib/components/Gallery.svelte";
+     import YouTubeLazyLoad from "#lib/components/YouTubeLazyLoad.svelte";
 
      let intro_gallery = [
         {link: "../images/members/ralt144mi.webp", description: "Rémi Georges"},

@@ -1,21 +1,14 @@
 <script lang="ts">
-  export let src: string = '';
-  export let title: string = '';
-  export let className: string = 'w-full h-full';
-  
-  let loaded = false;
-  let videoId = '';
-  let thumbnailError = false;
-  let thumbnailQuality = 'maxresdefault';
-  
+  type Props = { src?: string; title?: string; className?: string };
+  let { src = '', title = '', className = 'w-full h-full' }: Props = $props();
+
+  let loaded = $state(false);
+  let thumbnailError = $state(false);
+  let thumbnailQuality = $state('maxresdefault');
+
   // Extract video ID from YouTube URL
-  $: if (src) {
-    const match = src.match(/embed\/([^?]+)/);
-    if (match) {
-      videoId = match[1];
-    }
-  }
-  
+  const videoId = $derived(src.match(/embed\/([^?]+)/)?.[1] ?? '');
+
   function loadVideo() {
     loaded = true;
   }
@@ -36,7 +29,7 @@
 
 {#if !loaded}
   <button
-    on:click={loadVideo}
+    onclick={loadVideo}
     class="relative {className} bg-black group cursor-pointer overflow-hidden"
     aria-label="Play video: {title}"
   >
@@ -47,7 +40,7 @@
         alt={title}
         class="w-full h-full object-cover"
         loading="lazy"
-        on:error={handleThumbnailError}
+        onerror={handleThumbnailError}
       />
     {:else}
       <!-- Elegant placeholder when no thumbnail is available -->
@@ -66,7 +59,7 @@
     {/if}
     
     <!-- Play button overlay -->
-    <div class="absolute inset-0 flex items-center justify-center bg-black bg-opacity-30 group-hover:bg-opacity-40 transition-all duration-200">
+    <div class="absolute inset-0 flex items-center justify-center bg-black/30 group-hover:bg-black/40 transition-all duration-200">
       <div class="bg-red-600 rounded-xl p-4 group-hover:scale-110 transition-transform duration-200">
         <svg
           class="w-12 h-12 text-white"
@@ -94,5 +87,5 @@
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     referrerpolicy="strict-origin-when-cross-origin"
     allowfullscreen
-  />
+  ></iframe>
 {/if}

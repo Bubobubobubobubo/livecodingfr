@@ -2,13 +2,16 @@
     <title>Réseaux</title> 
 </svelte:head>
 <script>
-     import Grid from "$lib/components/Grid.svelte";
-     import SoftwareCard from "$lib/components/SoftwareCard.svelte";
-     import Info from "$lib/components/Info.svelte";
-     import Reseaux from "$lib/data/reseaux.json";
-     import { shuffleArray } from "$lib/utils";
+     import Grid from "#lib/components/Grid.svelte";
+     import SoftwareCard from "#lib/components/SoftwareCard.svelte";
+     import Info from "#lib/components/Info.svelte";
+     import Reseaux from "#lib/data/reseaux.json";
+     import { onMount } from "svelte";
+     import { shuffled } from "#lib/utils.ts";
      let reseaux = Reseaux;
-     shuffleArray(reseaux);
+     onMount(() => {
+          reseaux = shuffled(Reseaux);
+     });
 </script>
 
 # Réseaux

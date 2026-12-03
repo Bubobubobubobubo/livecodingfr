@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { theme, type Theme } from '$lib/stores/theme';
+  import { theme, type Theme } from '#lib/stores/theme.ts';
   import { onMount } from 'svelte';
 
   const themes: { value: Theme; label: string }[] = [
@@ -9,14 +9,11 @@
     { value: 'catppuccin-frappe', label: 'Frappé' }
   ];
 
-  let currentTheme: Theme;
-
   onMount(() => {
     theme.init();
   });
 
-  $: currentTheme = $theme;
-  $: currentThemeData = themes.find(t => t.value === currentTheme) || themes[0];
+  const currentThemeData = $derived(themes.find(t => t.value === $theme) || themes[0]);
 
   function cycleTheme() {
     theme.toggle();
@@ -24,7 +21,7 @@
 </script>
 
 <button
-  on:click={cycleTheme}
+  onclick={cycleTheme}
   class="text-sm font-medium text-theme-text-muted hover:text-theme-accent-primary transition-colors duration-200 flex items-center gap-2"
   aria-label="Changer le thème: {currentThemeData.label}"
   title="Thème: {currentThemeData.label}"

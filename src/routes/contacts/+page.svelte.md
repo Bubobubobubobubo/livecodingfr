@@ -2,9 +2,9 @@
     <title>Contact</title> 
 </svelte:head>
 <script>
-     import Info from "$lib/components/Info.svelte"
-     import Grid from "$lib/components/Grid.svelte"
-     import ContactCard from "$lib/components/ContactCard.svelte"
+     import Info from "#lib/components/Info.svelte"
+     import Grid from "#lib/components/Grid.svelte"
+     import ContactCard from "#lib/components/ContactCard.svelte"
      
      const contacts = [
        {

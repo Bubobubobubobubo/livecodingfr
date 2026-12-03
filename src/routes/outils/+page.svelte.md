@@ -2,13 +2,16 @@
     <title>Outils</title> 
 </svelte:head>
 <script>
-     import Grid from "$lib/components/Grid.svelte";
-     import SoftwareCard from "$lib/components/SoftwareCard.svelte";
-     import Software from "$lib/data/outils.json";
-     import Info from "$lib/components/Info.svelte";
-     import { shuffleArray } from "$lib/utils";
+     import Grid from "#lib/components/Grid.svelte";
+     import SoftwareCard from "#lib/components/SoftwareCard.svelte";
+     import Software from "#lib/data/outils.json";
+     import Info from "#lib/components/Info.svelte";
+     import { onMount } from "svelte";
+     import { shuffled } from "#lib/utils.ts";
      let softwares = Software;
-     shuffleArray(softwares);
+     onMount(() => {
+          softwares = shuffled(Software);
+     });
 </script>
 
 # Outils

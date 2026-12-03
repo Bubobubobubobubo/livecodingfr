@@ -2,12 +2,15 @@
     <title>Presse</title> 
 </svelte:head>
 <script>
-     import Grid from "$lib/components/Grid.svelte";
-     import Press from "$lib/components/Press.svelte";
-     import Presse from "$lib/data/presse.json";
-     import { shuffleArray } from "$lib/utils";
+     import Grid from "#lib/components/Grid.svelte";
+     import Press from "#lib/components/Press.svelte";
+     import Presse from "#lib/data/presse.json";
+     import { onMount } from "svelte";
+     import { shuffled } from "#lib/utils.ts";
      let general_press = Presse;
-     shuffleArray(general_press);
+     onMount(() => {
+          general_press = shuffled(Presse);
+     });
 </script>
 
 # Presse

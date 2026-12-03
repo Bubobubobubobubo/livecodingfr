@@ -50,7 +50,7 @@ Site Livecoding.fr
 └── Configuration
     ├── Layout principal (+layout.svelte)
     ├── Gestion des thèmes (theme.ts)
-    └── Styles globaux (app.postcss)
+    └── Styles globaux (app.css)
 ```
 
 ## Comment contribuer ?

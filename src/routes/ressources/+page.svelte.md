@@ -2,10 +2,10 @@
     <title>Ressources</title> 
 </svelte:head>
 <script>
-  import Info from "$lib/components/Info.svelte";
-  import Grid from "$lib/components/Grid.svelte";
-  import ResourceCard from "$lib/components/ResourceCard.svelte";
-  import YouTubeLazyLoad from "$lib/components/YouTubeLazyLoad.svelte";
+  import Info from "#lib/components/Info.svelte";
+  import Grid from "#lib/components/Grid.svelte";
+  import ResourceCard from "#lib/components/ResourceCard.svelte";
+  import YouTubeLazyLoad from "#lib/components/YouTubeLazyLoad.svelte";
   
   const frenchResources = [
     {

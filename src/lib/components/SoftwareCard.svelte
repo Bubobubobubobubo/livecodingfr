@@ -1,9 +1,6 @@
 <script lang="ts">
-  export let name: string;
-  export let creator: string;
-  export let link: string;
-  export let image: string;
-  export let description: string;
+  type Props = { name: string; creator: string; link: string; image: string; description: string };
+  let { name, creator, link, image, description }: Props = $props();
 </script>
 
 <a
@@ -18,7 +15,7 @@
       loading="lazy"
     />
   </div>
-  <div class="flex flex-col flex-grow p-4">
+  <div class="flex flex-col grow p-4">
     <div class="mb-3">
       <h3 class="text-lg font-bold text-theme-text-primary mb-1 tracking-tight leading-tight group-hover:text-theme-accent-primary transition-colors">
         {name}
@@ -37,5 +34,6 @@
     display: -webkit-box;
     -webkit-box-orient: vertical;
     -webkit-line-clamp: 3;
+    line-clamp: 3;
   }
 </style>

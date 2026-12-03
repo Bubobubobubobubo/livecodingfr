@@ -1,6 +1,5 @@
-import { defineMDSveXConfig as defineConfig } from "mdsvex";
-
-const config = defineConfig({
+/** @satisfies {import('mdsvex').MdsvexOptions} */
+const config = {
   extensions: [".svelte.md", ".md", ".svx"],
   layout: {},
   highlight: {
@@ -11,6 +10,6 @@ const config = defineConfig({
 
   remarkPlugins: [],
   rehypePlugins: [],
-});
+};
 
 export default config;

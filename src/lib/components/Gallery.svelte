@@ -3,7 +3,7 @@
     link: string;
     description: string;
   };
-  export let pictures: Picture[];
+  let { pictures }: { pictures: Picture[] } = $props();
 </script>
 
 <div class="grid grid-cols-2 md:grid-cols-3 gap-6 my-8">

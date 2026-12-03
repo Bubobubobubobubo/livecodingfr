@@ -1,12 +1,8 @@
 <script>
   /** @typedef {{ title: string, href: string, description?: string }} Link */
 
-  export let title = "";
-  export let href = "";
-  export let image = "";
-  export let description = "";
-  /** @type {Link[]} */
-  export let links = [];
+  /** @type {{ title?: string, href?: string, image?: string, description?: string, links?: Link[] }} */
+  let { title = "", href = "", image = "", description = "", links = [] } = $props();
 </script>
 
 <div class="resource-card">

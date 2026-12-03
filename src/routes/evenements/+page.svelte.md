@@ -2,9 +2,9 @@
     <title>Évènements</title> 
 </svelte:head>
 <script>
-     import Calendar from "$lib/components/Calendar.svelte";
-     import Info from "$lib/components/Info.svelte";
-     import Evenements from "$lib/data/evenements.json";
+     import Calendar from "#lib/components/Calendar.svelte";
+     import Info from "#lib/components/Info.svelte";
+     import Evenements from "#lib/data/evenements.json";
      const passe = Evenements.passe;
      const avenir = Evenements.avenir;
 </script>

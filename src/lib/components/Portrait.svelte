@@ -1,10 +1,8 @@
 <script lang="ts">
   import LazyImage from './LazyImage.svelte';
   
-  export let image: string;
-  export let name: string;
-  export let site: string;
-  export let description: string;
+  type Props = { image: string; name: string; site: string; description: string };
+  let { image, name, site, description }: Props = $props();
 </script>
 
 <div
@@ -36,7 +34,7 @@
     <div class="pb-2">
       <a
         href={site}
-        class="btn btn-sm bg-theme-bg-tertiary hover:bg-theme-bg-secondary text-theme-text-primary border-none transition-colors duration-200 px-4"
+        class="btn btn-sm text-sm/none bg-theme-bg-tertiary hover:bg-theme-bg-secondary text-theme-text-primary border-none transition-colors duration-200 px-4"
         target="_blank"
         rel="noopener noreferrer"
       >

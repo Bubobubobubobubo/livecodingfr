@@ -1,9 +1,13 @@
 <script>
-  export let className = '';
-  export let columns = null; // null = auto-fill, number = fixed columns
-  export let gap = 1.5; // rem
-  export let minWidth = 320; // px for auto-fill mode
-  
+  /** @type {{ className?: string, columns?: number | null, gap?: number, minWidth?: number, children: import('svelte').Snippet }} */
+  let {
+    className = '',
+    columns = null, // null = auto-fill, number = fixed columns
+    gap = 1.5, // rem
+    minWidth = 320, // px for auto-fill mode
+    children
+  } = $props();
+
   const getGridStyle = () => {
     const gapStyle = `gap: ${gap}rem;`;
     const marginStyle = `margin: 2rem 0;`;
@@ -19,7 +23,7 @@
 </script>
 
 <div class="grid-container {className}" style={getGridStyle()}>
-  <slot />
+  {@render children()}
 </div>
 
 <style>
