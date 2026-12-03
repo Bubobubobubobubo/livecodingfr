@@ -35,7 +35,6 @@
               <a href="/ressources" class="nav-link">Ressources</a>
               <a href="/presse" class="nav-link">Presse</a>
               <a href="/contacts" class="nav-link">Contact</a>
-              <a href="https://cookieforum.livecoding.fr" class="nav-link">Forum</a>
             </div>
           </div>
 
@@ -74,7 +73,6 @@
               <a href="/ressources" class="mobile-nav-link" onclick={() => showMenu = false}>Ressources</a>
               <a href="/presse" class="mobile-nav-link" onclick={() => showMenu = false}>Presse</a>
               <a href="/contacts" class="mobile-nav-link" onclick={() => showMenu = false}>Contact</a>
-              <a href="https://cookieforum.livecoding.fr" class="mobile-nav-link" onclick={() => showMenu = false}>Forum</a>
             </div>
           </div>
         </div>
