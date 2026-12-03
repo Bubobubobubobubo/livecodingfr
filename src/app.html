@@ -1,7 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 	<head>
 		<meta charset="utf-8" />
+		<script>
+			// Apply the saved theme before the first paint. The key matches src/lib/stores/theme.ts.
+			try {
+				const theme = localStorage.getItem('livecoding-theme');
+				if (theme) document.documentElement.setAttribute('data-theme', theme);
+			} catch {}
+		</script>
 		<link rel="icon" href="%sveltekit.assets%/favicon.png" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<meta name="theme-color" content="#ffffff">
@@ -13,7 +20,7 @@
 		<meta property="og:type" content="website">
 		<meta property="og:title" content="Live Coding France - Communauté française du live coding">
 		<meta property="og:description" content="Communauté française du live coding - ressources, guides, événements et outils pour la création musicale et visuelle en temps réel">
-		<meta property="og:image" content="%sveltekit.assets%/images/algorave_2025.jpg">
+		<meta property="og:image" content="https://livecoding.fr/images/algorave_2025.jpg">
 		<meta property="og:url" content="https://livecoding.fr">
 		<meta property="og:site_name" content="Live Coding France">
 		<meta property="og:locale" content="fr_FR">
@@ -21,7 +28,7 @@
 		<meta name="twitter:card" content="summary_large_image">
 		<meta name="twitter:title" content="Live Coding France - Communauté française du live coding">
 		<meta name="twitter:description" content="Communauté française du live coding - ressources, guides, événements et outils pour la création musicale et visuelle en temps réel">
-		<meta name="twitter:image" content="%sveltekit.assets%/images/algorave_2025.jpg">
+		<meta name="twitter:image" content="https://livecoding.fr/images/algorave_2025.jpg">
 		
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

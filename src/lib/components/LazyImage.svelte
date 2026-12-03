@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { onMount } from 'svelte';
+
   export let src: string;
   export let alt: string;
   export let className: string = '';
@@ -14,6 +16,11 @@
   function handleLoad() {
     loaded = true;
   }
+
+  // The image can load before hydration. In that case the load event does not occur again.
+  onMount(() => {
+    if (imageElement.naturalWidth > 0) loaded = true;
+  });
 </script>
 
 {#if shouldUseWebp}

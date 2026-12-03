@@ -30,13 +30,11 @@ Site Livecoding.fr
 ├── Données structurées (src/lib/data/)
 │   ├── membres.json        → Profils des membres
 │   ├── outils.json         → Outils de livecoding
-│   ├── ressources.json     → Ressources et liens
 │   ├── evenements.json     → Événements et actualités
 │   ├── reseaux.json        → Liens réseaux sociaux
 │   └── presse.json         → Articles de presse
 │
 ├── Composants (src/lib/components/)
-│   ├── TitleBar.svelte     → Barre de titre
 │   ├── Portrait.svelte     → Portraits des membres
 │   ├── SoftwareCard.svelte → Cartes outils
 │   ├── ResourceCard.svelte → Cartes ressources
@@ -60,7 +58,7 @@ Site Livecoding.fr
 - Les pages du site sont écrites en **Markdown**. Vous pouvez les modifier même
   sans connaissance préalable de la programmation web.
 - Les informations structurées (outils, membres, etc) sont contenues dans des
-fichiers JSON qui sont dans `src/data`. Ajoutez votre info, et c'est tout :
+fichiers JSON qui sont dans `src/lib/data`. Ajoutez votre info, et c'est tout :
 
 ```js
 {

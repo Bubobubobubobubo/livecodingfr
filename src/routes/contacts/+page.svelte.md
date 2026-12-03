@@ -36,7 +36,7 @@
 
 # Contact
 
-<Info info="<b>Livecoding.fr</b> n'est ni un collectif ni une organisation. L'objectif de ce site est uniquement de centraliser l'information et de donner plus de visibilité à la scène <i>live coding</i> francophone. Pour discuter et rencontrer des <i>live coders</i> francophones, rejoignez les communautés ci-dessous." markdown=false />
+<Info info="<b>Livecoding.fr</b> n'est ni un collectif ni une organisation. L'objectif de ce site est uniquement de centraliser l'information et de donner plus de visibilité à la scène <i>live coding</i> francophone. Pour discuter et rencontrer des <i>live coders</i> francophones, rejoignez les communautés ci-dessous." />
 
 <Grid>
   {#each contacts as contact}

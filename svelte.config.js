@@ -16,6 +16,7 @@ const config = {
     adapter: adapter({
       precompress: true,
       pages: "dist",
+      fallback: "404.html",
     }),
     alias: {
       $data: "src/data",

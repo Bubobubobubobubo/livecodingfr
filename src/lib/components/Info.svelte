@@ -1,17 +1,5 @@
 <script lang="ts">
-  import { onMount } from "svelte";
-  import { marked } from "marked";
   export let info: string;
-  export let markdown: boolean;
-  let htmlContent = "";
-
-  onMount(() => {
-    if (markdown) {
-      htmlContent = marked(info);
-    } else {
-      htmlContent = info;
-    }
-  });
 </script>
 
 <div class="alert bg-theme-bg-secondary border-theme-border-primary border mb-6">

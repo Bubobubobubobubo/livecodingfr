@@ -1148,7 +1148,7 @@
 # Ressources et liens documentaires
  
 <Info info="Cette page est une liste de ressources pouvant servir à se former un paysage de la pratique du <em>live coding</em>, de ses réseaux et de ses outils. Nous mettons principalement en valeur les sources francophones afin de faciliter leur découverte et en raison de leur rareté.  À leur suite, nous incluons toutes les autres ressources 
-disponibles en anglais. Toute contribution est la bienvenue pour parfaire ce petit tour d'horizon." markdown=false />
+disponibles en anglais. Toute contribution est la bienvenue pour parfaire ce petit tour d'horizon." />
 
 
 ## France : groupes, collectifs, lieux

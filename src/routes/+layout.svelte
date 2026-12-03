@@ -1,8 +1,6 @@
 <script lang="ts">
   import "../app.postcss";
   import ThemeSwitcher from '$lib/components/ThemeSwitcher.svelte';
-  export let data = {};
-  export let form = null;
   
   let showMenu = false;
   function toggleNavbar() {

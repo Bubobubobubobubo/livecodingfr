@@ -1,8 +1,11 @@
 <script>
+  /** @typedef {{ title: string, href: string, description?: string }} Link */
+
   export let title = "";
   export let href = "";
   export let image = "";
   export let description = "";
+  /** @type {Link[]} */
   export let links = [];
 </script>
 
